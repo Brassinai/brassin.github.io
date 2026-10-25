@@ -10,14 +10,14 @@
     </div>
   </figure>
   <div class="ds-product-story__copy">
-    <span class="ds-eyebrow">{{ product.tag }}</span>
+    {% unless include.home %}<span class="ds-eyebrow">{{ product.tag }}</span>{% endunless %}
     <{{ story_heading }} id="product-{{ product.key }}-title">{{ product.display_title | default: product.title }}</{{ story_heading }}>
-    <p class="ds-product-story__promise">{{ product.promise }}</p>
+    {% unless include.home %}<p class="ds-product-story__promise">{{ product.promise }}</p>{% endunless %}
     <p class="ds-product-story__description">{{ product.desc }}</p>
     <div class="ds-product-story__end">
-      <span class="ds-status">{{ product.status }}</span>
+      {% unless include.home %}<span class="ds-status">{{ product.status }}</span>{% endunless %}
       {% if story_link != '#' and story_link != '' %}
-      <a class="ds-text-link" href="{% if story_external %}{{ story_link }}{% else %}{{ story_link | relative_url }}{% endif %}" {% if story_external %}target="_blank" rel="noopener"{% endif %}>{{ product.action | default: 'View product' }} <span aria-hidden="true">↗</span></a>
+      <a class="ds-text-link" href="{% if story_external %}{{ story_link }}{% else %}{{ story_link | relative_url }}{% endif %}" {% if story_external %}target="_blank" rel="noopener"{% endif %}>View <span aria-hidden="true">↗</span></a>
       {% endif %}
     </div>
   </div>

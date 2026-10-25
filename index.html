@@ -1762,12 +1762,12 @@ image: "/images/legacy/brassin2.jpg"
     <section class="products-section" id="products" aria-labelledby="home-products-title">
       <div class="ds-shell">
         <div class="ds-section-head reveal">
-          <div><span class="ds-eyebrow">02 / selected products</span><h2 id="home-products-title">Work that leaves<br>the lab.</h2></div>
+          <div><span class="ds-eyebrow">02 / selected products</span><h2 id="home-products-title">Our products</h2></div>
         </div>
         <div class="ds-products-list">
           {% for p in site.data.products %}
             {% if p.key == 'infercloud' or p.key == 'inferops' or p.key == 'debrief' %}
-              {% include product-story.html product=p heading='h3' %}
+              {% include product-story.html product=p heading='h3' home=true %}
             {% endif %}
           {% endfor %}
         </div>
