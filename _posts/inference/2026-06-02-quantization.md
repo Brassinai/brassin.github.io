@@ -3,6 +3,7 @@ layout: slide
 title: "Inference: Quantization and Attention workflow"
 date: 2026-06-02
 category: inference
+insight_featured: true
 author:
  - Stephen Oni
 excerpt: "A Brief introduction to Quantization and Attention workflow for Inference"

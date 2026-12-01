@@ -12,9 +12,9 @@
   image_height: 1316
   layout: "feature"
   action: "Open InferCloud"
-  link: "https://dashboard.148.113.207.91.sslip.io/"
+  link: "https://infercloud.brassinai.com/"
   github: ""
-  status: "In development"
+  status: "Live"
   stack:
     - Model Routing
     - Cloud Access
@@ -29,14 +29,14 @@
   img: "/assets/images/products/inferops-terminal.svg"
   alt: "Illustrated terminal showing an InferOps inference provisioning workflow"
   caption: "InferOps interface concept · provisioning workflow"
-  image_fit: "contain"
+  image_fit: "cover"
   image_width: 1600
   image_height: 900
   layout: "standard"
-  action: "View InferOps on GitHub"
-  link: "https://github.com/brassinai/inferops"
+  action: "Open InferOps"
+  link: "https://inferops.brassinai.com/"
   github: "https://github.com/brassinai/inferops"
-  status: "In development"
+  status: "Live"
   stack:
     - Inference Serving
     - Orchestration

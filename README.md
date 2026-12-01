@@ -13,7 +13,6 @@ A technical blog built with **Jekyll** and deployed on **GitHub Pages**. Article
 │   ├── header.html
 │   └── footer.html
 ├── _posts/              # 📝 Markdown articles go here
-│   ├── 2025-11-01-exploring-vision-language-models.md
 │   ├── 2025-11-01-getting-started-with-hpc.md
 │   ├── 2025-11-01-inside-the-compiler.md
 │   ├── 2025-11-01-notes-on-simplicity-and-documentation.md

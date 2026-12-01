@@ -107,7 +107,6 @@
     <g font-family="JetBrains Mono, monospace" font-size="21" font-weight="600">
       <text x="670" y="734" fill="#F0BF62">$ python provision.py</text>
       <text x="670" y="764" fill="#F1E7DA">deploying gpu-vllm-qwen...</text>
-      <text x="670" y="792" fill="#8DDB9A">endpoint ready: https://api.inferops.run/gpu-vllm-qwen</text>
     </g>
   </g>
 

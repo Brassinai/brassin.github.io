@@ -6,6 +6,9 @@ permalink: /pages/insights/
 ---
 
 {% assign slide_posts = site.posts | where: "layout", "slide" | sort: "date" | reverse %}
+{% assign featured_posts = slide_posts | where: "insight_featured", true %}
+{% assign other_posts = slide_posts | where_exp: "post", "post.insight_featured != true" %}
+{% assign slide_posts = featured_posts | concat: other_posts %}
 {% assign slide_categories = slide_posts | map: "category" | uniq %}
 
 <section class="ds-page-intro" aria-labelledby="insights-title">
